@@ -129,6 +129,7 @@ export default function App(){
           {
             BlogJudul: "Bahas Daredevil",
             BlogImg: daredevil,
+            altJudul: 'Thumbnail Daredevil',
             BlogLink:"https://blogpararel.vercel.app/daredevil",
             BlogDeskripsi: "Movie & Series"
           },
@@ -136,12 +137,14 @@ export default function App(){
             BlogJudul: "Keyboard",
             BlogLink:"https://blogpararel.vercel.app/keyboard",
             BlogImg: keyboard,
+            altJudul: 'Koleksi keyboard pribadi',
             BlogDeskripsi: "Boys will be Boys"
           },
           {
             BlogJudul: "Lihat lainnya",
             BlogLink:"https://blogpararel.vercel.app/",
             BlogImg: magang,
+            altJudul: 'Thubnail blog lainnya',
             BlogDeskripsi: "",
             special: true
           },
